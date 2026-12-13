@@ -32,6 +32,7 @@ https://moratorium.ai/
 https://airesistlist.org/
 
 ## Petitions
+[Pro-Human AI Decleration](https://humanstatement.org/)
 
 [Give Users Control: Let Us Turn Off AI-Generated Content](https://c.org/qTPjyTKrSD)
 
