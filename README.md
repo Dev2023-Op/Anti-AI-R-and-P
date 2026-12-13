@@ -3,6 +3,7 @@
 We need to step forward and stop the development of ai before it excedes the total capability of humanity.
 
 [Resources](#Resources)
+
 [Petitions](#Petitions):
   - [Fight back against AI Datacenters](#Fight-back-against-AI-Datacenters)
 
