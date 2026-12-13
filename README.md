@@ -1,5 +1,11 @@
 # Anti AI Resources and Petitions
 
+We need to step forward and stop the development of ai before it excedes the total capability of humanity.
+
+[Resources](#Resources)
+[Petitions](#Petitions):
+  - [Fight back against AI Datacenters](#Fight-back-against-AI-Datacenters)
+
 ## Resources
 
 https://www.antiai.com/
@@ -27,3 +33,7 @@ https://moratorium.ai/
 [End generative AI involvement with the Pentagon, Department of War, & Surveillance](https://c.org/vfzR69ZdDS)
 
 [Create AI Privacy](https://c.org/NsP8Hhj98K)
+
+### Fight back against AI Datacenters
+
+[Petition to halt the Coreweave AI data center from being built in Kenilworth NJ!](https://c.org/Jp7fSC24ww)
