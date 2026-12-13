@@ -23,6 +23,8 @@ https://pauseai.info/
 
 https://moratorium.ai/
 
+https://airesistlist.org/
+
 ## Petitions
 
 [Give Users Control: Let Us Turn Off AI-Generated Content](https://c.org/qTPjyTKrSD)
