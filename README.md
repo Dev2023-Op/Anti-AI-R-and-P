@@ -3,6 +3,7 @@
 ## Resources
 
 https://www.antiai.com/
+
 https://www.noai.com/
 
 ## Petitions
