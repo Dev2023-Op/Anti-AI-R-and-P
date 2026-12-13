@@ -7,6 +7,8 @@ We need to step forward and stop the development of ai before it excedes the tot
 [Petitions](#Petitions):
   - [Fight back against AI Datacenters](#Fight-back-against-AI-Datacenters)
 
+[Dunces](dunces.md)
+
 ## Why hate AI?
 
 - AI has been stealing content from innocent people and using it to create competition in their industry. If this continues there will be no more industries that are not oversaturated by ai bots.
