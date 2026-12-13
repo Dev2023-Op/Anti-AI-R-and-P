@@ -37,4 +37,10 @@ https://moratorium.ai/
 
 ### Fight back against AI Datacenters
 
+[Stop the proposal for the AI Data Centre in HeatherBrae.](https://www.change.org/p/stop-the-proposal-for-the-ai-data-centre-in-heatherbrae)
+
+[Stopping the Ai data centers in Australia](https://www.change.org/p/stopping-the-ai-data-centers-in-australia)
+
+[Pause and scrutinize the construction of a data centre in Wyong](https://www.change.org/p/pause-and-scrutinize-the-construction-of-a-data-centre-in-wyong)
+
 [Petition to halt the Coreweave AI data center from being built in Kenilworth NJ!](https://c.org/Jp7fSC24ww)
