@@ -1,4 +1,6 @@
 # List of people I hate
 
 ### Sam Altman
+![Sam Altman Award](https://img.shields.io/badge/%F0%9F%8F%86-Biggest_Dunce-FFD700?style=for-the-badge)
+
 ![Image of the filthy Sam Altman](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz-lEWH_qoaVAgNagc-JS5fPKOeNBm9fNZs5mux1XrLQ&s)
