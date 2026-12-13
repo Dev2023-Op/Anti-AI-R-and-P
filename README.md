@@ -16,6 +16,6 @@ https://moratorium.ai/
 
 ## Petitions
 
-[End generative AI involvement with the Pentagon, Department of War, & Surveillance]
+[End generative AI involvement with the Pentagon, Department of War, & Surveillance](https://c.org/vfzR69ZdDS)
 
 [Create AI Privacy](https://c.org/NsP8Hhj98K)
