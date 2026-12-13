@@ -9,6 +9,10 @@ We need to step forward and stop the development of ai before it excedes the tot
 
 ## Resources
 
+[Anti AI Reddit](https://www.reddit.com/r/antiai/)
+
+[Search Engine AI Blocker](https://github.com/jruns/disable-ai)
+
 https://www.antiai.com/
 
 https://www.noai.com/
@@ -18,8 +22,6 @@ https://safe.ai/
 https://pauseai.info/
 
 https://moratorium.ai/
-
-[Search Engine AI Blocker](https://github.com/jruns/disable-ai)
 
 ## Petitions
 
